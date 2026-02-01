@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom New Tab - Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options">
+    <h1>Custom New Tab</h1>
+    <p class="description">Enter the URL to open when you open a new tab. Leave empty to show the fallback page.</p>
+    <form id="options-form">
+      <label for="customNewTabUrl">New tab URL</label>
+      <input type="text" id="customNewTabUrl" name="customNewTabUrl" placeholder="https://example.com" autocomplete="url">
+      <p id="error" class="error" aria-live="polite"></p>
+      <button type="submit">Save</button>
+    </form>
+    <p id="saved" class="saved" aria-live="polite"></p>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
